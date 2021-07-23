@@ -6,12 +6,12 @@ Diferenciar en las tecnologías empleadas en su estructura
 ---
 
 <ins>Entorno de ejecución</ins>
-- **NodeJS** 
+- **NodeJS**   
 _Nos permite tener una aplicación web o API, del lado servidor, usando JavaScript_
 
 <ins>Marcos o frameworks utilizados</ins>
 
-- **Express** 
+- **Express**  
 _Dota de funcionalidades y minimalismo extra a NodeJS en cuanto a las aplicaciones web o API's_
 
 <ins>Base de datos</ins>
@@ -42,41 +42,41 @@ _Dota de funcionalidades y minimalismo extra a NodeJS en cuanto a las aplicacion
     </tbody>
 </table>
 
-- **Mongoose** 
+- **Mongoose**  
 _Librería (ODM) utilizada para extender y minimizar las funcionalidades que podemos usar con MongoDB_
 
 
 <ins>Motor de plantilla de renderizado html</ins>
-- **EJS**
+- **EJS**  
 _Facilita la transmisión de datos, desde el servidor a la vista_
 
 <ins>Otras librerías o módulos utilizados:</ins>
 
-- **Passport**
+- **Passport**  
 _Autenticación y registro de usuarios mediante estrategias_
 
-- **Jest/Pupetter/Supertest**
+- **Jest/Pupetter/Supertest**  
 _Implementación TDD en el proyecto. Test unitarios, de integración y end-to-end._
 
-- **Nodemailer**
+- **Nodemailer**  
 _Envío de correo electrónico mediante un servidor SMTP. Utilizado para recuperar contraseña usuario o informar que se acerca la fecha del recordatorio de una tarea._
 
 
 ### Frontend - Vista del usuario
 ---
 
-- **Boostrap** 
+- **Boostrap**  
 _Librería que simplifica el diseño y la adaptación del mismo para cualquier agente de usuario_
 
 <ins>Lenguajes de programación, marcado y de estilo utilizados</ins>
 
-- **JavaScript ES6** 
+- **JavaScript ES6**   
 _Dinamismo al código estático HTML_
 
-- **HTML5** 
+- **HTML5**  
 _Estructural_
 
-- **CSS3** 
+- **CSS3**  ## # ## ### 
 _Estilos propios para el diseño de la app_
 
 # Mejoras en un futuro
