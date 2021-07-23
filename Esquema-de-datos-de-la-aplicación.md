@@ -12,7 +12,7 @@ Este esquema refleja de forma gráfica las colecciones de datos que la aplicaci�
 * Añadir una fecha de finalización.
 * Registrarse en la aplicación.
 
-### Funcionalidades de usuario registrado.
+### Funcionalidades de usuarios registrados:
 
 * Crear los workspaces privados.
 * Tener acceso a los workspaces privados.
