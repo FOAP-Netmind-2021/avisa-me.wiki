@@ -76,7 +76,7 @@ _Dinamismo al código estático HTML_
 - **HTML5**  
 _Estructural_
 
-- **CSS3**  ## # ## ### 
+- **CSS3**   
 _Estilos propios para el diseño de la app_
 
 # Mejoras en un futuro
