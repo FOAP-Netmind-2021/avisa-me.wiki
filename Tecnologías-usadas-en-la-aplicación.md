@@ -55,17 +55,22 @@ _Facilita la transmisión de datos, desde el servidor a la vista_
 - **Passport**  
 _Autenticación y registro de usuarios mediante estrategias_
 
-- **Jest/Pupetter/Supertest**  
+- **Jest/Puppeteer/Supertest**  
 _Implementación TDD en el proyecto. Test unitarios, de integración y end-to-end._
 
 - **Nodemailer**  
 _Envío de correo electrónico mediante un servidor SMTP. Utilizado para recuperar contraseña usuario o informar que se acerca la fecha del recordatorio de una tarea._
 
+- **exportFromJSON**  
+_Exportación de datos a los diferentes formatos, text, css, html, json, csv, xls y xml._
+
+- **Node Cron**  
+_Programador de tareas en JS puro. Ejecuta scripts de forma programada._
 
 ### Frontend - Vista del usuario
 ---
 
-- **Boostrap**  
+- **Bootstrap**  
 _Librería que simplifica el diseño y la adaptación del mismo para cualquier agente de usuario_
 
 <ins>Lenguajes de programación, marcado y de estilo utilizados</ins>
