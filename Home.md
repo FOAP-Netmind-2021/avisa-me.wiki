@@ -25,6 +25,14 @@
 <table>
    <tr>
       <td  width="1200">
+        <a href="https://user-images.githubusercontent.com/80645252/127365958-0db3a2fd-0df3-4dee-9858-55d0ca99429b.mp4">Prototipo Figma</a>
+      </td>
+   </tr>
+</table>
+
+<table>
+   <tr>
+      <td  width="1200">
         <a href="https://github.com/FOAP-Netmind-2021/avisa-me/wiki/Esquema-de-datos-de-la-aplicaci%C3%B3n">Esquema de datos de la aplicación</a>
       </td>
    </tr>
