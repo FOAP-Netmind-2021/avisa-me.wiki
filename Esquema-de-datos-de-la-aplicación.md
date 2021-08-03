@@ -27,6 +27,6 @@ Este esquema refleja de forma gr√°fica las colecciones de datos que la aplicaci√
 users: :id, role, email, password, subscription, createdAt, updatedAt.
 subscriptions: _id, account, limitWorkspace, workspaces [], user, createdAt, updatedAt.
 workspaces: _id, name, settings {hideCompletedTask, visibility, _id}, tasks, createdAt, updatedAt, subscription.
-tasks: _id, reminderNotification, title, text, workspace, createdAt, updatedAt, color, reminderDate, finishedDate, trashed.
+tasks: _id, reminderNotification, title, text, workspace, createdAt, updatedAt, color, reminderDate, finishedDate, trashed
 
 <img width="900" alt="Captura" src="https://user-images.githubusercontent.com/79173115/126785229-7a484ec2-dd25-474b-a64f-8766a9cf2a4f.PNG">
